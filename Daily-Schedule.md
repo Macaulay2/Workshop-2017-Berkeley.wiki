@@ -39,7 +39,6 @@
 <td>15:00-16:15</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Projects </td>
 </tr>
 <tr>
 <td>16:15-16:45</td>
