@@ -1,4 +1,4 @@
-## Please use this page to post style (and find out and use) conventions for writing packages in Macaulay 2.
+### Please use this page to post style (and find out and use) conventions for writing packages in Macaulay 2.
 
 * General recommendations :
 ** Any violation of the guide is allowed if it enhances readability.
