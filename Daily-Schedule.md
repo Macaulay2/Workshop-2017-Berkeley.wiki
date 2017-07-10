@@ -50,7 +50,7 @@
 <td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Finish up Future/Closing, Happy Hour, Travel </td>
+<td> Finish up Future/Closing (done by 5pm) </td>
 </tr>
 </table>
 
