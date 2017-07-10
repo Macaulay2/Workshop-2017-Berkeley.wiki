@@ -1,7 +1,7 @@
 <table border="1">
 <tr>
 <td></td>
-<td>**Wednesday**</td>
+<td><strong>Wednesday</strong></td>
 <td>**Thursday**</td>
 <td>**Friday**</td>
 </tr>
