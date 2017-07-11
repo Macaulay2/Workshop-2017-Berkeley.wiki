@@ -34,7 +34,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Branden Stone (leader)
 * Ben Drabkin
 
-### Cladiu & Greg
+### Toric, Cohomology, Representations, Local Rings
 * Cladiu Raicu (leader)
 * Greg Smith (leader)
 * Michael Perlman
@@ -43,6 +43,8 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Joshua Pollitz
 * Christopher Eur
 
+### A-Discriminants and Maximum Likelihood Degree (start with group above for M2 support)
+* Serken Hosten
 
 ### Splines
 * Gwen Whieldon
