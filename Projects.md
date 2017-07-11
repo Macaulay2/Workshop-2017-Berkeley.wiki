@@ -18,6 +18,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Matthew Mastroeni
 * Jonathan Montaño
 * Jay White
+* Mike Loper
 
 ### DG Algebras
 * Alexandra Seceleanu (leader)
