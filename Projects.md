@@ -44,6 +44,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mengyuan Zhang
 * Mahrud Sayrafi
 * Joshua Pollitz
+* Christopher Eur
 
 
 ### Splines
