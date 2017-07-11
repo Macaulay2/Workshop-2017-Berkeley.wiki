@@ -7,6 +7,10 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mordechai Katzman
 * Karl Schwede (tentative, may work remotely)
 
+### Frobenius (Start out with group above for M2 support)
+* Mel Hochster
+* Ilir Dema
+
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
 * Josephine Yu (leader)
