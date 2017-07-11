@@ -35,7 +35,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Ben Drabkin
 
 ### Toric, Cohomology, Representations, Local Rings
-* Cladiu Raicu (leader)
+* Claudiu Raicu (leader)
 * Greg Smith (leader)
 * Michael Perlman
 * Mengyuan Zhang
