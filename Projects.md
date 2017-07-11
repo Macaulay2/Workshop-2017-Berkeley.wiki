@@ -11,6 +11,9 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mel Hochster
 * Ilir Dema
 
+### Rees Algebras
+* David Eisenbud (leader)
+
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
 * Josephine Yu (leader)
