@@ -47,7 +47,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Serken Hosten
 
 ### Splines
-* Gwen Whieldon
+* Gwen Whieldon (leader)
 * Michael DiPasquale
 
 ### Parametric GB
