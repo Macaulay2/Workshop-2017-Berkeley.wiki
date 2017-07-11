@@ -15,12 +15,9 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Sonja Mapes (leader)
 * Josephine Yu (leader)
 * DJ Bruce
-* Elie Alhajjar
-* Erin Bela (tentative)
 * Sema Gunturkun
 * Rebecca R.G. 
 * Matthew Mastroeni
-* Jonathan Montaño
 * Jay White
 * Mike Loper
 
