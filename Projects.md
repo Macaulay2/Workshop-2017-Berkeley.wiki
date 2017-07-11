@@ -21,18 +21,16 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Jay White
 * Mike Loper
 
-### DG Algebras
-* Alexandra Seceleanu (leader)
-* Eloísa Grifo
-
 ### Numerical 
 * Anton Leykin (leader)
 * Nathan Bliss
 * Jeff Sommers (possibly interface work)
 
 ### Symbolic Powers 
+* Alexandra Seceleanu (leader)
 * Branden Stone (leader)
 * Ben Drabkin
+* Eloísa Grifo
 
 ### Toric, Cohomology, Representations, Local Rings
 * Claudiu Raicu (leader)
@@ -43,7 +41,10 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Joshua Pollitz
 * Christopher Eur
 
-### A-Discriminants and Maximum Likelihood Degree (start with group above for M2 support)
+### Simplicial Complexes (start with group above as might fit well with other work in that group)
+* Jason McCullough
+
+### A-Discriminants and Maximum Likelihood Degree (start with group two above for M2 support)
 * Serken Hosten
 
 ### Splines
