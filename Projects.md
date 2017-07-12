@@ -13,7 +13,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 
 ### Rees Algebras
 * David Eisenbud (leader)
-* Whitney Lake
+* Whitney Liske
 
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
