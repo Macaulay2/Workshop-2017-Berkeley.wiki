@@ -13,6 +13,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 
 ### Rees Algebras
 * David Eisenbud (leader)
+* Whitney Lake
 
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
@@ -56,5 +57,4 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 
 ### Parametric GB
 * David Swinarski (leader)
-* Whitney Lake
 * Hang Huang
