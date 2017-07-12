@@ -24,6 +24,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Matthew Mastroeni
 * Jay White
 * Mike Loper
+* Giulio Caviglia
 
 ### Numerical 
 * Anton Leykin (leader)
