@@ -5,7 +5,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Emily Witt (leader)
 * Pedro Teixeira
 * Mordechai Katzman
-* Karl Schwede (tentative, may work remotely)
+* Karl Schwede (tentative, working remotely)
 
 ### Numerical Semigroups (Start out with group above for M2 support)
 * Mel Hochster
