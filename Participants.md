@@ -15,7 +15,7 @@
 * David Bayer
 * David Eisenbud
 * David Swinarski
-* DJ Bruce
+* Juliette Bruce
 * Dustin Ross
 * Eloísa Grifo
 * Emily Witt
