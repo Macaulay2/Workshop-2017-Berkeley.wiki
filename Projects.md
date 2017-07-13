@@ -18,7 +18,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
 * Josephine Yu (leader)
-* DJ Bruce
+* Juliette Bruce
 * Sema Gunturkun
 * Rebecca R.G. 
 * Matthew Mastroeni
