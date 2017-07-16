@@ -1,3 +1,6 @@
+### Locations
+The opening session and "presentation" sessions will be in 60 Evans Hall.  Groups will break up and meet in 939, 891 and 1015 Evans for project work.   
+
 <table border="1">
 <tr>
 <td></td>
