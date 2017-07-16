@@ -6,8 +6,8 @@
 <td><strong>Friday</strong></td>
 </tr>
 <tr>
-<td><strong>8:30-9:30**</td>
-<td> Intro to the Workshop</td>
+<td><strong>8:30-9:30</strong></td>
+<td> Intro to the Workshop (60 Evans Hall)</td>
 <td> Presentations</td>
 <td> Presentations </td>
 </tr>
@@ -53,6 +53,8 @@
 <td> Finish up Future/Closing (done by 5pm) </td>
 </tr>
 </table>
+
+We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley Campus.
 
 === Presentation Speakers ===
 
