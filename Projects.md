@@ -26,6 +26,8 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Anton Leykin (leader)
 * Nathan Bliss
 * Jeff Sommers (possibly interface work)
+
+### Numerical Semigroups (coordinate with group above for support)
 * Ilir Dema
 
 ### Symbolic Powers 
