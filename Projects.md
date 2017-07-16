@@ -7,10 +7,6 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mordechai Katzman
 * Karl Schwede (tentative, working remotely)
 
-### Numerical Semigroups (Start out with group above for M2 support)
-* Mel Hochster
-* Ilir Dema
-
 ### Rees Algebras
 * David Eisenbud (leader)
 * Whitney Liske
@@ -30,6 +26,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Anton Leykin (leader)
 * Nathan Bliss
 * Jeff Sommers (possibly interface work)
+* Ilir Dema
 
 ### Symbolic Powers 
 * Alexandra Seceleanu (leader)
