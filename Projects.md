@@ -10,6 +10,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 ### Rees Algebras
 * David Eisenbud (leader)
 * Whitney Liske
+* Mahrud Sayrafi (local rings)
 
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
@@ -41,7 +42,6 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Greg Smith (leader)
 * Michael Perlman
 * Mengyuan Zhang
-* Mahrud Sayrafi
 * Joshua Pollitz
 * Christopher Eur
 
