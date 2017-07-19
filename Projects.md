@@ -11,6 +11,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * David Eisenbud (leader)
 * Whitney Liske
 * Mahrud Sayrafi (local rings)
+* Ilir Dema
 
 ### Monomial Ideals and Combinatorics
 * Sonja Mapes (leader)
