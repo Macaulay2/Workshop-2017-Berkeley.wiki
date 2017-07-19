@@ -15,12 +15,12 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Zhangchi Chen
 * Michael Perlman
 * Mike Loper
+* Juliette Bruce
 
 
 ### Monomial Ideals and Combinatorics (1015)
 * Sonja Mapes (leader)
 * Josephine Yu (leader)
-* Juliette Bruce
 * Sema Gunturkun
 * Rebecca R.G. 
 * Matthew Mastroeni
