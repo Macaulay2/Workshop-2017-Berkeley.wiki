@@ -59,3 +59,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 ### Parametric GB
 * David Swinarski (leader)
 * Hang Huang
+
+### Database of (space) curves
+* Mike Stillman (leader)
+* Robin Hartshorne
