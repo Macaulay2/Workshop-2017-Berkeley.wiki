@@ -10,15 +10,14 @@
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
+* [David Swinarski](http://faculty.fordham.edu/dswinarski/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
 * Chen Zhangchi
-* David Swinarski
 * Dustin Ross
-
 * Emily Witt
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
 * Gwyneth Whieldon
