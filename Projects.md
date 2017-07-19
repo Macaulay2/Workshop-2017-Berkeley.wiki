@@ -14,6 +14,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Ilir Dema
 * Zhangchi Chen
 * Michael Perlman
+* Mike Loper
 
 
 ### Monomial Ideals and Combinatorics (1015)
@@ -24,7 +25,6 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Rebecca R.G. 
 * Matthew Mastroeni
 * Jay White
-* Mike Loper
 * Giulio Caviglia
 
 ### Numerical (1015)
