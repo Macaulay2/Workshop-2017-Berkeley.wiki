@@ -63,7 +63,7 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
 
 * Thursday AM
 
-..* Juliette Bruce
+** Juliette Bruce
 
 * Thursday PM
 
