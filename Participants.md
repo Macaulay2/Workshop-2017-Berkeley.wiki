@@ -4,6 +4,7 @@
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
+* [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
@@ -15,7 +16,6 @@
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
 * Chen Zhangchi
-* Daniel Hernández
 * David Swinarski
 * Dustin Ross
 
