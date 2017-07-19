@@ -20,6 +20,7 @@
 * [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
 * [Emily Witt](http://witt.faculty.ku.edu)
 * [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
+* [Martin Helmer](https://math.berkeley.edu/~mhelmer/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
