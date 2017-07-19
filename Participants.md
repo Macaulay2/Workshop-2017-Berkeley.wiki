@@ -10,6 +10,7 @@
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
+* [Mike Stillman](http://www.math.cornell.edu/~mike/)
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
 * [David Swinarski](http://faculty.fordham.edu/dswinarski/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
@@ -36,7 +37,6 @@
 * Michael DiPasquale
 * Michael Perlman
 * Mike Loper
-* Mike Stillman
 * Mordechai Katzman
 * Nasrin Altafi Razlighi
 * Nathan Bliss
