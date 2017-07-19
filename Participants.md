@@ -1,6 +1,7 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [David Eisenbud](https://www.msri.org/~de/)
+* [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Alessio Sammartano
@@ -17,7 +18,7 @@
 * Daniel Hernández
 * David Swinarski
 * Dustin Ross
-* Eloísa Grifo
+
 * Emily Witt
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
 * Gwyneth Whieldon
