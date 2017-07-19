@@ -19,7 +19,7 @@
 * Dustin Ross
 * Eloísa Grifo
 * Emily Witt
-* [Gregory G. Smith](www.mast.queensu.ca/~ggsmith)
+* [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
 * Gwyneth Whieldon
 * Hang Huang
 * Ilir Dema
