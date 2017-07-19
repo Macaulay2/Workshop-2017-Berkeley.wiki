@@ -42,13 +42,14 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Eloísa Grifo
 
 ### Toric, Cohomology, Representations, Local Rings (1015)
-* Claudiu Raicu (leader)
 * Greg Smith (leader)
-* Joshua Pollitz
+* Justin Chen
 * Christopher Eur
 
 ### Simplicial Complexes (start with group above as might fit well with other work in that group) (1015)
-* Jason McCullough
+* Jason McCullough (leader)
+* Joshua Pollitz
+* Claudiu Raicu 
 
 ### A-Discriminants and Maximum Likelihood Degree (start with group two above for M2 support)
 * Serken Hosten
