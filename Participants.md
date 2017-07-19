@@ -15,6 +15,7 @@
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
 * [Emily Witt](http://witt.faculty.ku.edu)
+* [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
@@ -26,7 +27,6 @@
 * Jay White
 * Jeff Sommars
 * JIMOH ABOLORE IBRAHIM
-* Josephine Yu
 * Joshua Pollitz
 * Leon Zhang
 * Mahrud Sayrafi
