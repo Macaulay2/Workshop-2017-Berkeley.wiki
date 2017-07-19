@@ -9,9 +9,11 @@
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
+* [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
 * [David Swinarski](http://faculty.fordham.edu/dswinarski/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
+* [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
@@ -19,8 +21,6 @@
 * Chen Zhangchi
 * Dustin Ross
 * Emily Witt
-* [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
-* Gwyneth Whieldon
 * Hang Huang
 * Ilir Dema
 * Jay White
@@ -29,7 +29,7 @@
 * Josephine Yu
 * Joshua Pollitz
 * Leon Zhang
-* [Mahrud Sayrafi](https://github.com/mahrud)
+* Mahrud Sayrafi
 * Matthew Mastroeni
 * Mel Hochster
 * Mengyuan Zhang
