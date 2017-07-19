@@ -49,7 +49,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 ### A-Discriminants and Maximum Likelihood Degree (start with group two above for M2 support)
 * Serken Hosten
 
-### Splines (939)
+### Splines (891)
 * Gwen Whieldon (leader)
 * Michael DiPasquale
 
