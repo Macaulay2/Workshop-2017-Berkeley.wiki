@@ -14,13 +14,13 @@
 * [David Swinarski](http://faculty.fordham.edu/dswinarski/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
+* [Emily Witt](http://witt.faculty.ku.edu)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
 * Chen Zhangchi
 * Dustin Ross
-* Emily Witt
 * Hang Huang
 * Ilir Dema
 * Jay White
