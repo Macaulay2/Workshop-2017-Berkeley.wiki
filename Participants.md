@@ -3,10 +3,10 @@
 * [David Eisenbud](https://www.msri.org/~de/)
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
+* [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Alessio Sammartano
-* Alexandra Seceleanu
 * Amelia Taylor
 * Anton Leykin
 * Ayesha Asloob Qureshi
