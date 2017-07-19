@@ -1,3 +1,5 @@
+* [Dave Bayer](http://www.math.columbia.edu/~bayer/)
+* [David Eisenbud](https://www.msri.org/~de/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Alessio Sammartano
@@ -12,8 +14,6 @@
 * Christopher Eur
 * Claudiu Raicu
 * Daniel Hernández
-* [Dave Bayer](http://www.math.columbia.edu/~bayer/)
-* [David Eisenbud](https://www.msri.org/~de/)
 * David Swinarski
 * Juliette Bruce
 * Dustin Ross
