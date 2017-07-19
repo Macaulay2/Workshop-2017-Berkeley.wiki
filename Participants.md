@@ -1,6 +1,7 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [David Eisenbud](https://www.msri.org/~de/)
+* [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
@@ -13,7 +14,6 @@
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
 * Chen Zhangchi
-* Christopher Eur
 * Claudiu Raicu
 * Daniel Hernández
 * David Swinarski
