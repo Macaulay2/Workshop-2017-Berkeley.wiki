@@ -12,7 +12,7 @@
 * Christopher Eur
 * Claudiu Raicu
 * Daniel Hernández
-* David Bayer
+* [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * David Eisenbud
 * David Swinarski
 * Juliette Bruce
