@@ -1,5 +1,6 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Juliette Bruce](https://juliettebruce.github.io)
+* Justin Chen
 * [David Eisenbud](https://www.msri.org/~de/)
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
