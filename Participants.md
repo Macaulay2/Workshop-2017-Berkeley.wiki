@@ -6,6 +6,7 @@
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
+* [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
@@ -37,7 +38,6 @@
 * Michael DiPasquale
 * Michael Perlman
 * Mike Loper
-* Mordechai Katzman
 * Nasrin Altafi Razlighi
 * Nathan Bliss
 * Navid Nemati
