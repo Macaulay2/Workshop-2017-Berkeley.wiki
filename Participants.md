@@ -8,6 +8,7 @@
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
+* [Sonja Mapes](http://www3.nd.edu/~smapes1/)
 * [Jason McCullough](http://users.rider.edu/~jmccullough/)
 * [Joshua Pollitz](http://www.math.unl.edu/people/gta)
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
@@ -50,6 +51,5 @@
 * Robert Marshawn Walker
 * Sema Gunturkun
 * Serkan Hosten
-* Sonja Mapes
 * Whitney Liske
 * Yassine Amri
