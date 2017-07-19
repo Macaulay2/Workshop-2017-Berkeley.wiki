@@ -5,6 +5,7 @@
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
+* [Claudiu Raicu](https://www3.nd.edu/~craicu/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
@@ -14,7 +15,6 @@
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
 * Chen Zhangchi
-* Claudiu Raicu
 * Daniel Hernández
 * David Swinarski
 * Dustin Ross
