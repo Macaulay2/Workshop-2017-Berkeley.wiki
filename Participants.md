@@ -1,13 +1,13 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [David Eisenbud](https://www.msri.org/~de/)
+* [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Alessio Sammartano
 * Alexandra Seceleanu
 * Amelia Taylor
-* Andre Galligo
 * Anton Leykin
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
