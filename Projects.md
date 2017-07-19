@@ -13,6 +13,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mahrud Sayrafi (local rings)
 * Ilir Dema
 * Zhangchi Chen
+* Michael Perlman
 
 
 ### Monomial Ideals and Combinatorics (1015)
@@ -40,8 +41,6 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 ### Toric, Cohomology, Representations, Local Rings (1015)
 * Claudiu Raicu (leader)
 * Greg Smith (leader)
-* Michael Perlman
-* Mengyuan Zhang
 * Joshua Pollitz
 * Christopher Eur
 
@@ -62,3 +61,4 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 ### Database of (space) curves (1015)
 * Mike Stillman (leader)
 * Robin Hartshorne
+* Mengyuan Zhang
