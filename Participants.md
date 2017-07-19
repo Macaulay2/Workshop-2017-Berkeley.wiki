@@ -9,6 +9,7 @@
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
 * [Jason McCullough](http://users.rider.edu/~jmccullough/)
+* [Joshua Pollitz](http://www.math.unl.edu/people/gta)
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
@@ -32,7 +33,6 @@
 * Jay White
 * Jeff Sommars
 * JIMOH ABOLORE IBRAHIM
-* Joshua Pollitz
 * Leon Zhang
 * Mahrud Sayrafi
 * Matthew Mastroeni
