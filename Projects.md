@@ -13,6 +13,9 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mahrud Sayrafi (local rings)
 * Ilir Dema
 * Zhangchi Chen
+
+## Betti Tables for a Given Hilbert Function (939)
+* David Eisenbud (leader)
 * Michael Perlman
 * Mike Loper
 * Juliette Bruce
