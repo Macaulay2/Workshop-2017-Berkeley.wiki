@@ -3,12 +3,12 @@
 * [David Eisenbud](https://www.msri.org/~de/)
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
+* [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
-* Anton Leykin
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
 * Branden Stone
