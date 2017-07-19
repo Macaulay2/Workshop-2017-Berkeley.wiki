@@ -29,7 +29,7 @@
 * Josephine Yu
 * Joshua Pollitz
 * Leon Zhang
-* Mahrud Sayrafi
+* [Mahrud Sayrafi](https://github.com/mahrud)
 * Matthew Mastroeni
 * Mel Hochster
 * Mengyuan Zhang
