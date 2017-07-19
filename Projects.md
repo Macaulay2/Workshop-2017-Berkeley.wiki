@@ -12,6 +12,8 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Whitney Liske
 * Mahrud Sayrafi (local rings)
 * Ilir Dema
+* Zhangchi Chen
+
 
 ### Monomial Ideals and Combinatorics (1015)
 * Sonja Mapes (leader)
