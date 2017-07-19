@@ -6,12 +6,12 @@
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
+* [Branden Stone](http://home.adelphi.edu/~bstone/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
-* Branden Stone
 * Chen Zhangchi
 * Christopher Eur
 * Claudiu Raicu
