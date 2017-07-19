@@ -1,4 +1,5 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
+* [Juliette Bruce](https://juliettebruce.github.io)
 * [David Eisenbud](https://www.msri.org/~de/)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
@@ -15,7 +16,6 @@
 * Claudiu Raicu
 * Daniel Hernández
 * David Swinarski
-* Juliette Bruce
 * Dustin Ross
 * Eloísa Grifo
 * Emily Witt
