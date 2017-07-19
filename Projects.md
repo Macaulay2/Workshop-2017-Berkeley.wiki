@@ -62,3 +62,6 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 * Mike Stillman (leader)
 * Robin Hartshorne
 * Mengyuan Zhang
+
+### FGLM algorithm (changing monomial orders in Groebner bases): talk to Martin if you want to work on this with him
+* Martin Helmer (leader)
