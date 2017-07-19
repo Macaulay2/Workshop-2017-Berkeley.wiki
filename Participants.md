@@ -5,9 +5,9 @@
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
+* [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
-* Amelia Taylor
 * Anton Leykin
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
