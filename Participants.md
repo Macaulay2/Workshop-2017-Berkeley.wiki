@@ -1,3 +1,7 @@
+[Photos from the Conference/Workshop](https://davideisenbud.smugmug.com/Other/170718-DaveMike-Birthday-Fest)
+
+[The same photos for mobile](https://davideisenbud.smugmug.com/Other/170718-DaveMike-Birthday-Fest?mobile=true)
+
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Adam Boocher](http://www.math.utah.edu/~boocher/)
 * [Nathan Bliss](https://www.math.uic.edu/people/profile?netid=nbliss2)
