@@ -6,6 +6,7 @@
 * [Zhangchi Chen](https://arxiv.org/abs/1705.10572)
 * [Ilir Dema](https://www.math.toronto.edu/cms/dema-ilir/)
 * [Michael DiPasquale](http://math.okstate.edu/people/mdipasq/)
+* [Benjamin Drakbin](http://www.math.unl.edu/people/gta)
 * [David Eisenbud](https://www.msri.org/~de/)
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
@@ -39,17 +40,3 @@
 * [Emily Witt](http://witt.faculty.ku.edu)
 * [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
 * [Mengyuan Zhang](https://math.berkeley.edu/~myzhang/)
-
-* Abu Chackalamannil Thomas
-* Adebiyi Adeyinka Funmilola
-* Ayesha Asloob Qureshi
-* Benjamin Drakbin
-* Dustin Ross
-* Hang Huang
-* JIMOH ABOLORE IBRAHIM
-* Leon Zhang
-* Nasrin Altafi Razlighi
-* Navid Nemati
-* Neeraj Kumar
-* Robert Marshawn Walker
-* Yassine Amri
