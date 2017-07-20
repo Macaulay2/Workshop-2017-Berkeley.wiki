@@ -8,7 +8,8 @@
 
 ####Alexandra Seceleanu
 
-2. Workflow for git (as explained by Branden)
+ Workflow for git (as explained by Branden)
+
 
 1. turn on machine
 2. check what branch you’re on using ‘git branch’ 
