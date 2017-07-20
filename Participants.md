@@ -11,6 +11,7 @@
 * [Sonja Mapes](http://www3.nd.edu/~smapes1/)
 * [Jason McCullough](http://users.rider.edu/~jmccullough/)
 * [Joshua Pollitz](http://www.math.unl.edu/people/gta)
+* [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
@@ -40,7 +41,6 @@
 * Mel Hochster
 * Mengyuan Zhang
 * Michael DiPasquale
-* Michael Perlman
 * Mike Loper
 * Nasrin Altafi Razlighi
 * Nathan Bliss
