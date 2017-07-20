@@ -23,10 +23,10 @@ Now that you have made, saved, and committed all of your desired edits, you will
 
 8. `git pull` (this is an extra precaution just to make sure your local branch is up to date with the remote branch)
 9. `git push` (better to always specify the references `git push origin branchname`)
-10. `git checkout "project branch"` (You are moving over to the project branch in order to pull all the updates from the server. We want to make sure everything is up to date before merging)
+10. `git checkout <project branch>` (You are moving over to the project branch in order to pull all the updates from the server. We want to make sure everything is up to date before merging)
 11. `git pull` (updates the project branch)
-12. `git checkout "your branch"` (Now we move over our personal branch so we can move the latest version of your project branch into your personal branch.)
-13. `git merge "project branch"` (Now your personal branch is the latest and greatest)
+12. `git checkout <your branch>` (Now we move over our personal branch so we can move the latest version of your project branch into your personal branch.)
+13. `git merge <project branch>` (Now your personal branch is the latest and greatest)
 
 If you followed the above steps, then you may or may not have created conflicts. That is ok, just resolve them the way we learned in the GitHub crash course. Further, you should run through your program one more time. You have just merged someone else's changes from the project branch to yours, so you should check to see if their code breaks your code. If all is working as desired, commit/push any changes following steps 3 to 6, and then do the following.
 
