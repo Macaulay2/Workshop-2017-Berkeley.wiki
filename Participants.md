@@ -12,6 +12,7 @@
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
 * [Sema Güntürkün](http://www-personal.umich.edu/~gunturku/)
+* [Robin Hartshorne](https://math.berkeley.edu/people/faculty/robin-c-hartshorne)
 * [Martin Helmer](https://math.berkeley.edu/~mhelmer/)
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
