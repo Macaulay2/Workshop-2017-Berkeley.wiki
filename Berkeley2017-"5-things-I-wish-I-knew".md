@@ -20,7 +20,7 @@
 7. can repeat steps 5. & 6. as desired 
 8. ‘git pull’ (this is an extra precaution)
 9. ‘git push’ 
-10. git checkout "project branch"'
+10. 'git checkout "project branch"'
 11. 'git pull'
 12. 'git checkout "your branch"'
 13. 'git merge "project branch"'
