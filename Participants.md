@@ -32,6 +32,7 @@
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
 * [Pedro Teixeira](https://www.knox.edu/academics/majors-and-minors/mathematics/faculty/teixeira-pedro)
 * [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
+* [Jay White](http://www.ms.uky.edu/~jwh245/)
 * [Emily Witt](http://witt.faculty.ku.edu)
 * [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
 * [Mengyuan Zhang](https://math.berkeley.edu/~myzhang/)
@@ -42,7 +43,6 @@
 * Benjamin Drakbin
 * Dustin Ross
 * Hang Huang
-* [Jay White](http://www.ms.uky.edu/~jwh245/)
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
 * Matthew Mastroeni
