@@ -16,6 +16,7 @@
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
+* [Jeff Sommars](http://homepages.math.uic.edu/~sommars/)
 * [Mike Stillman](http://www.math.cornell.edu/~mike/)
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
 * [David Swinarski](http://faculty.fordham.edu/dswinarski/)
@@ -33,7 +34,7 @@
 * Hang Huang
 * Ilir Dema
 * Jay White
-* Jeff Sommars
+
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
 * Mahrud Sayrafi
