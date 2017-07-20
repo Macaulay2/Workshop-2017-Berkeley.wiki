@@ -1,6 +1,7 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [Justin Chen](https://math.berkeley.edu/people/grad/justin-chen)
+* [Zhangchi Chen](https://arxiv.org/abs/1705.10572)
 * [Ilir Dema](https://www.math.toronto.edu/cms/dema-ilir/)
 * [Michael DiPasquale](http://math.okstate.edu/people/mdipasq/)
 * [David Eisenbud](https://www.msri.org/~de/)
