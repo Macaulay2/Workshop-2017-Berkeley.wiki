@@ -10,7 +10,7 @@
 
 Workflow for git (as explained by Branden)
 
-The following steps outline how one could work on your personal branch while while at the same time using `git` to track your changes. Tracking changes with multiple commits allows us to easily go revert our work back in time in case you introduce an unwanted feature. 
+The following steps outline how one could work on your personal branch while at the same time using `git` to track your changes. Tracking changes with multiple commits allows us to easily go revert our work back in time in case you introduce an unwanted feature. 
 1. turn on machine
 2. check what branch you’re on using `git branch`
 3. to change branch (if you need to) use `git checkout <your branch>`
