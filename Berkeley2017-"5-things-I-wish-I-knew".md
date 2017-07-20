@@ -30,7 +30,7 @@ Now that you have made, saved, and committed all of your desired edits, you will
 
 If you followed the above steps, then you may or may not have created conflicts. That is ok, just resolve them the way we learned in the GitHub crash course. Further, you should run through your program one more time. You have just merged someone else's changes from the project branch to yours, so you should check to see if their code breaks your code. If all is working as desired, commit/push any changes following steps 3 to 6, and then do the following.
 
-15. `git checkout "project branch"` (moving over to the project branch in order to merge your stuff into it)
-16. `git merge "your branch"` (merges your changes over on your local machine)
+15. `git checkout <project branch>` (moving over to the project branch in order to merge your stuff into it)
+16. `git merge <your branch>` (merges your changes over on your local machine)
 17. `git push` (pushes your local changes to the GitHub servers so that your teammates can view the changes)
 15. go back to  number 3 at the beginning (you will need to change back to your branch) 
