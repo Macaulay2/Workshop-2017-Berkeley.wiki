@@ -17,6 +17,7 @@
 * [Mike Loper](http://www-users.math.umn.edu/~loper012/)
 * [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
 * [Sonja Mapes](http://www3.nd.edu/~smapes1/)
+* [Matthew Mastroeni](http://www.math.illinois.edu/People/graduatestudents.html)
 * [Jason McCullough](http://users.rider.edu/~jmccullough/)
 * [Joshua Pollitz](http://www.math.unl.edu/people/gta)
 * [Michael Perlman](https://www3.nd.edu/~mperlman/)
@@ -46,11 +47,9 @@
 * Hang Huang
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
-* Matthew Mastroeni
 * Nasrin Altafi Razlighi
 * Nathan Bliss
 * Navid Nemati
 * Neeraj Kumar
 * Robert Marshawn Walker
-
 * Yassine Amri
