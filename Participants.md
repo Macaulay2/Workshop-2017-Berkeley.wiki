@@ -40,18 +40,14 @@
 * Leon Zhang
 * Mahrud Sayrafi
 * Matthew Mastroeni
-* Mel Hochster
 * Mengyuan Zhang
-
 * Mike Loper
 * Nasrin Altafi Razlighi
 * Nathan Bliss
 * Navid Nemati
 * Neeraj Kumar
 * Pedro Teixeira
-
 * Robert Marshawn Walker
 * Sema Gunturkun
-* Serkan Hosten
 * Whitney Liske
 * Yassine Amri
