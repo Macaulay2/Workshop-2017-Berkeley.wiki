@@ -72,8 +72,8 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
     + Eloísa Grifo
 
 * Thursday PM
-    + Chris Eur
-    + Justin Chen
+    + Chris Eur (LT)
+    + Justin Chen (LT)
     
 * Friday AM
     + Ben Drabkin
