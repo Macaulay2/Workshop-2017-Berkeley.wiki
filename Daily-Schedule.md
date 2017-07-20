@@ -68,6 +68,9 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
     + Michael Perlman
     + Whitney Liske
     + Zhangchi Chen
+    + Josh Pollitz
+
+
 
 
 * Thursday PM
