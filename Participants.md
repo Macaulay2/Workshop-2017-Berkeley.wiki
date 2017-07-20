@@ -1,4 +1,5 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
+* [Adam Boocher](http://www.math.utah.edu/~boocher/)
 * [Nathan Bliss](https://www.math.uic.edu/people/profile?netid=nbliss2)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [Giulio Caviglia](https://www.math.purdue.edu/~gcavigli/)
