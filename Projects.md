@@ -64,6 +64,7 @@ Welcome to the projects page.  Below is a rough division of topics for the works
 
 ### Database of (space) curves (1015)
 * Mike Stillman (leader)
+* Frank Schreyer
 * Robin Hartshorne
 * Mengyuan Zhang
 
