@@ -19,7 +19,7 @@
 6. `git commit -am “message”` (This assumes you want to stage and commit everything in your branch that is being tracked) Alternative, a two step process of `git add filename` then `git commit -m "message"`
 7. can repeat steps 5. & 6. as desired 
 8. `git pull` (this is an extra precaution)
-9. `git push` 
+9. `git push` (better to always specify the references `git push origin branchname`)
 10. `git checkout "project branch"`
 11. `git pull`
 12. `git checkout "your branch"`
