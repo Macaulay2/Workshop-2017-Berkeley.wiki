@@ -73,11 +73,11 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
 
 * Thursday PM
     + Amelia Taylor (20 min Git merging)
-    + Chris Eur (LT)
-    + Justin Chen (LT)
     + Mike Loper (LT)
     
 * Friday AM
     + Ben Drabkin (LT)
+    + Chris Eur (LT)
+    + Justin Chen (LT)
 
 * Friday PM
