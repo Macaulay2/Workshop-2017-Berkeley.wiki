@@ -1,4 +1,5 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
+* [Nathan Bliss](https://www.math.uic.edu/people/profile?netid=nbliss2)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [Giulio Caviglia](https://www.math.purdue.edu/~gcavigli/)
 * [Justin Chen](https://math.berkeley.edu/people/grad/justin-chen)
@@ -48,7 +49,6 @@
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
 * Nasrin Altafi Razlighi
-* Nathan Bliss
 * Navid Nemati
 * Neeraj Kumar
 * Robert Marshawn Walker
