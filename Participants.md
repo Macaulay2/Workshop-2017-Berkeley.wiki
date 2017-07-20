@@ -26,6 +26,7 @@
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
 * [David Swinarski](http://faculty.fordham.edu/dswinarski/)
 * [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
+* [Pedro Teixeira](https://www.knox.edu/academics/majors-and-minors/mathematics/faculty/teixeira-pedro)
 * [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
 * [Emily Witt](http://witt.faculty.ku.edu)
 * [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
@@ -48,7 +49,6 @@
 * Nathan Bliss
 * Navid Nemati
 * Neeraj Kumar
-* Pedro Teixeira
 * Robert Marshawn Walker
 * Sema Gunturkun
 * Yassine Amri
