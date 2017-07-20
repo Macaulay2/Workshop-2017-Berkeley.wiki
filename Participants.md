@@ -10,6 +10,7 @@
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Whitney Liske](http://www3.nd.edu/~wradil/)
+* [Mike Loper](http://www-users.math.umn.edu/~loper012/)
 * [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
 * [Sonja Mapes](http://www3.nd.edu/~smapes1/)
 * [Jason McCullough](http://users.rider.edu/~jmccullough/)
@@ -43,8 +44,6 @@
 * Leon Zhang
 * Mahrud Sayrafi
 * Matthew Mastroeni
-
-* Mike Loper
 * Nasrin Altafi Razlighi
 * Nathan Bliss
 * Navid Nemati
@@ -52,5 +51,4 @@
 * Pedro Teixeira
 * Robert Marshawn Walker
 * Sema Gunturkun
-
 * Yassine Amri
