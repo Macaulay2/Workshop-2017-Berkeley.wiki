@@ -74,6 +74,7 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
 * Thursday PM
     + Amelia Taylor (20 min Git merging)
     + Mike Loper (LT)
+    + Mahrud Sayrafi (M2)
     
 * Friday AM
     + Ben Drabkin (LT)
