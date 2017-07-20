@@ -9,6 +9,7 @@
 * [Martin Helmer](https://math.berkeley.edu/~mhelmer/)
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
+* [Whitney Liske](http://www3.nd.edu/~wradil/)
 * [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
 * [Sonja Mapes](http://www3.nd.edu/~smapes1/)
 * [Jason McCullough](http://users.rider.edu/~jmccullough/)
@@ -51,5 +52,5 @@
 * Pedro Teixeira
 * Robert Marshawn Walker
 * Sema Gunturkun
-* Whitney Liske
+
 * Yassine Amri
