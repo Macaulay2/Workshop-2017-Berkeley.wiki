@@ -16,7 +16,7 @@
 3. to change branch (if you need to) use 'git checkout <your branch>’
 4. 'git pull'
 5. do programming work and save your file
-6. type ’git commit -am “message”
+6. ’git commit -am “message”'
 7. can repeat steps 5. & 6. as desired 
 8. ‘git pull’ (this is an extra precaution)
 9. ‘git push’ 
@@ -24,6 +24,8 @@
 11. 'git pull'
 12. 'git checkout "your branch"'
 13. 'git merge "project branch"'
-14. 'git push'
-15. go back to  number 4 
-
+14. fix any conflicts and commit/push any changes following steps 3. to 6.
+15. 'git checkout "project branch"'
+16. 'git merge "your branch"'
+17. 'git push'
+15. go back to  number 3 (you will need to change back to your branch) 
