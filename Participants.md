@@ -9,7 +9,7 @@
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
-* [Sema Gunturkun](http://www-personal.umich.edu/~gunturku/)
+* [Sema Güntürkün](http://www-personal.umich.edu/~gunturku/)
 * [Martin Helmer](https://math.berkeley.edu/~mhelmer/)
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
