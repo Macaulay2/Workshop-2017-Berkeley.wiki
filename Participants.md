@@ -7,7 +7,7 @@
 * [Zhangchi Chen](https://arxiv.org/abs/1705.10572)
 * [Ilir Dema](https://www.math.toronto.edu/cms/dema-ilir/)
 * [Michael DiPasquale](http://math.okstate.edu/people/mdipasq/)
-* [Benjamin Drakbin](http://www.math.unl.edu/people/gta)
+* [Benjamin Drakbin](https://arxiv.org/abs/1704.07870)
 * [David Eisenbud](https://www.msri.org/~de/)
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
