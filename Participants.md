@@ -6,6 +6,7 @@
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
 * [Eloísa Grifo](http://people.virginia.edu/~er2eq/)
+* [Martin Helmer](https://math.berkeley.edu/~mhelmer/)
 * [Daniel Hernández](https://hernandez.faculty.ku.edu)
 * [Anton Leykin](http://people.math.gatech.edu/~aleykin3/)
 * [Mordechai Katzman](http://www.katzman.staff.shef.ac.uk)
@@ -26,7 +27,8 @@
 * [Gwyneth Whieldon](http://cs.hood.edu/~whieldon/)
 * [Emily Witt](http://witt.faculty.ku.edu)
 * [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
-* [Martin Helmer](https://math.berkeley.edu/~mhelmer/)
+* [Mengyuan Zhang](https://math.berkeley.edu/~myzhang/)
+
 * Abu Chackalamannil Thomas
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
@@ -40,7 +42,7 @@
 * Leon Zhang
 * Mahrud Sayrafi
 * Matthew Mastroeni
-* Mengyuan Zhang
+
 * Mike Loper
 * Nasrin Altafi Razlighi
 * Nathan Bliss
