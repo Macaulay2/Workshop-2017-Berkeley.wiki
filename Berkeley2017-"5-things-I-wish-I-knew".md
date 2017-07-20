@@ -14,7 +14,7 @@
 1. turn on machine
 2. check what branch you’re on using ‘git branch’ 
 3. to change branch (if you need to) use 'git checkout <your branch>’
-4. 'git pull'
+4. `git pull`
 5. do programming work and save your file
 6. ’git commit -am “message”'
 7. can repeat steps 5. & 6. as desired 
