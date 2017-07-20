@@ -42,7 +42,7 @@
 * Benjamin Drakbin
 * Dustin Ross
 * Hang Huang
-* Jay White
+* [Jay White](http://www.ms.uky.edu/~jwh245/)
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
 * Matthew Mastroeni
