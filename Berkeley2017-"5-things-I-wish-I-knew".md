@@ -20,7 +20,7 @@
 7. can repeat steps 5. & 6. as desired 
 8. ‘git pull’ (this is an extra precaution)
 9. ‘git push’ 
-10. do a pull request online with base: <project name>-2017 and target <your branch>
-11.do a pull request online with base: <your branch> and target <project name>-2017
+10. do a pull request online with base: "project name-2017" and target "your branch"
+11.do a pull request online with base: "your branch" and target "project name-2017"
 12. go back to  number 4 
 
