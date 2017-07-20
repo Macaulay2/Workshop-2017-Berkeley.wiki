@@ -39,10 +39,8 @@
 * Adebiyi Adeyinka Funmilola
 * Ayesha Asloob Qureshi
 * Benjamin Drakbin
-* Chen Zhangchi
 * Dustin Ross
 * Hang Huang
-
 * Jay White
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
