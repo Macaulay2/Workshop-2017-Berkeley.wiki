@@ -14,6 +14,7 @@
 * [Joshua Pollitz](http://www.math.unl.edu/people/gta)
 * [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Claudiu Raicu](https://www3.nd.edu/~craicu/)
+* [Rebecca R.G.](http://math.syr.edu/people/Profile.html?id=rirebhuh)
 * [Alessio Sammartano](https://sites.google.com/site/alessiosammartano/)
 * [Alexandra Seceleanu](http://www.math.unl.edu/~aseceleanu2/)
 * [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
@@ -48,7 +49,7 @@
 * Navid Nemati
 * Neeraj Kumar
 * Pedro Teixeira
-* Rebecca R.G.
+
 * Robert Marshawn Walker
 * Sema Gunturkun
 * Serkan Hosten
