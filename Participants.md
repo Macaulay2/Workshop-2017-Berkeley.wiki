@@ -1,6 +1,7 @@
 * [Dave Bayer](http://www.math.columbia.edu/~bayer/)
 * [Juliette Bruce](https://juliettebruce.github.io)
 * [Justin Chen](https://math.berkeley.edu/people/grad/justin-chen)
+* [Ilir Dema](https://www.math.toronto.edu/cms/dema-ilir/)
 * [Michael DiPasquale](http://math.okstate.edu/people/mdipasq/)
 * [David Eisenbud](https://www.msri.org/~de/)
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
@@ -40,11 +41,10 @@
 * Chen Zhangchi
 * Dustin Ross
 * Hang Huang
-* Ilir Dema
+
 * Jay White
 * JIMOH ABOLORE IBRAHIM
 * Leon Zhang
-
 * Matthew Mastroeni
 * Nasrin Altafi Razlighi
 * Nathan Bliss
