@@ -1,31 +1,36 @@
-### 5 Things I wish I knew...
+# 5 Things I wish I knew...
 
-####Adam Boocher
+### Adam Boocher
 
 1.  If you want git to use emacs instead of vi then in a terminal shell type:
 
             config --global core.editor emacs
 
-####Alexandra Seceleanu
+### Alexandra Seceleanu
 
- Workflow for git (as explained by Branden)
+Workflow for git (as explained by Branden)
 
-
+The following steps outline how one could work on your personal branch while while at the same time using `git` to track your changes. Tracking changes with multiple commits allows us to easily go revert our work back in time in case you introduce an unwanted feature. 
 1. turn on machine
-2. check what branch you’re on using ‘git branch’ 
-3. to change branch (if you need to) use 'git checkout <your branch>’
+2. check what branch you’re on using `git branch`
+3. to change branch (if you need to) use `git checkout <your branch>`
 4. `git pull`
 5. do programming work and save your file
 6. `git commit -am “message”` (This assumes you want to stage and commit everything in your branch that is being tracked) Alternative, a two step process of `git add filename` then `git commit -m "message"`
 7. can repeat steps 5. & 6. as desired 
-8. `git pull` (this is an extra precaution)
+
+Now that you have made, saved, and committed all of your desired edits, you will need to distribute your changes to the main project branch. The following steps assume you are currently on your personal branch. 
+
+8. `git pull` (this is an extra precaution just to make sure your local branch is up to date with the remote branch)
 9. `git push` (better to always specify the references `git push origin branchname`)
-10. `git checkout "project branch"`
-11. `git pull`
-12. `git checkout "your branch"`
-13. `git merge "project branch"`
-14. fix any conflicts and commit/push any changes following steps 3. to 6.
-15. `git checkout "project branch"`
-16. `git merge "your branch"`
-17. `git push`
-15. go back to  number 3 (you will need to change back to your branch) 
+10. `git checkout "project branch"` (You are moving over to the project branch in order to pull all the updates from the server. We want to make sure everything is up to date before merging)
+11. `git pull` (updates the project branch)
+12. `git checkout "your branch"` (Now we move over our personal branch so we can move the latest version of your project branch into your personal branch.)
+13. `git merge "project branch"` (Now your personal branch is the latest and greatest)
+
+If you followed the above steps, then you may or may not have created conflicts. That is ok, just resolve them the way we learned in the GitHub crash course. Further, you should run through your program one more time. You have just merged someone else's changes from the project branch to yours, so you should check to see if their code breaks your code. If all is working as desired, commit/push any changes following steps 3 to 6, and then do the following.
+
+15. `git checkout "project branch"` (moving over to the project branch in order to merge your stuff into it)
+16. `git merge "your branch"` (merges your changes over on your local machine)
+17. `git push` (pushes your local changes to the GitHub servers so that your teammates can view the changes)
+15. go back to  number 3 at the beginning (you will need to change back to your branch) 
