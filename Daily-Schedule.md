@@ -61,7 +61,7 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
 
 === Presentation Speakers ===
 
-* Thursday AM
+* Thursday AM (Lightning talks)
     + Juliette Bruce
     + Mahrud Sayrafi
     + Jeff Sommars
