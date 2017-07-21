@@ -6,6 +6,12 @@
 
             config --global core.editor emacs
 
+2.  Typing * often behaves how you want, e.g.  
+
+            rm *.aux
+
+3.  Typing Ctrl-L will clear the screen in terminal to clean up the display.
+
 ### Alexandra Seceleanu
 
 Workflow for git (as explained by Branden)
