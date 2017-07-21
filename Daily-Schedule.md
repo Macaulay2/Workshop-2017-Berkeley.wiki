@@ -36,7 +36,7 @@ The opening session and "presentation" sessions will be in 60 Evans Hall.  Group
 <td><strong>14:00-15:00</strong></td>
 <td rowspan = 2> Projects</td>
 <td> Presentations </td>
-<td> Presentations</td>
+<td> Presentations and closing remarks</td>
 </tr>
 <tr>
 <td><strong>15:00-16:15</strong></td>
@@ -47,13 +47,13 @@ The opening session and "presentation" sessions will be in 60 Evans Hall.  Group
 <td><strong>16:15-16:45</strong></td>
 <td> Break </td>
 <td> Break </td>
-<td> Future/Closing </td>
+<td> Break </td>
 </tr>
 <tr>
 <td><strong>16:45-18:00</strong></td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Finish up Future/Closing (done by 5pm) </td>
+<td> Projects</td>
 </tr>
 </table>
 
@@ -84,3 +84,4 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
     + Branden Stone (LT)
 
 * Friday PM
+    + Symbolic Powers (M2)
