@@ -80,7 +80,7 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
     + Ben Drabkin (LT)
     + Chris Eur (LT)
     + Justin Chen (LT)
-    + Ilir Dema
+    + Ilir Dema (LT)
     + Branden Stone (LT)
 
 * Friday PM
