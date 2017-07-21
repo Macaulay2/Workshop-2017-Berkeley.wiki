@@ -40,7 +40,7 @@
 * [Mike Stillman](http://www.math.cornell.edu/~mike/)
 * [Branden Stone](http://home.adelphi.edu/~bstone/)
 * [David Swinarski](http://faculty.fordham.edu/dswinarski/)
-* [Amelia Taylor](https://www.linkedin.com/in/ameliajtaylor)
+* [Amelia Taylor](https://ameliajtaylor.github.io)
 * [Pedro Teixeira](https://www.knox.edu/academics/majors-and-minors/mathematics/faculty/teixeira-pedro)
 * [Jay White](http://www.ms.uky.edu/~jwh245/)
 * [Emily Witt](http://witt.faculty.ku.edu)
