@@ -85,3 +85,5 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
 
 * Friday PM
     + Symbolic Powers (M2)
+    + SpaceCurves (M2)
+
