@@ -87,4 +87,5 @@ We will start promptly each morning at 8:30am in 60 Evans Hall on the Berkeley C
     + Symbolic Powers (M2)
     + SpaceCurves (M2)
     + Parallel Monodromy (M2) (chalkboard)
+    + F-singularities (M2) (if time exists)
 
