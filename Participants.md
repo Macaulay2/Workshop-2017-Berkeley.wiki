@@ -11,7 +11,7 @@
 * [Zhangchi Chen](https://arxiv.org/abs/1705.10572)
 * [Ilir Dema](https://www.math.toronto.edu/cms/dema-ilir/)
 * [Michael DiPasquale](http://math.okstate.edu/people/mdipasq/)
-* [Benjamin Drakbin](http://www.math.unl.edu/people/gta)
+* [Benjamin Drabkin](http://www.math.unl.edu/people/gta)
 * [David Eisenbud](https://www.msri.org/~de/)
 * [Christopher Eur](https://math.berkeley.edu/~ceur/)
 * [André Galligo](http://math.unice.fr/~galligo/)
