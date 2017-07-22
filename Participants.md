@@ -46,3 +46,4 @@
 * [Emily Witt](http://witt.faculty.ku.edu)
 * [Josephine Yu](http://people.math.gatech.edu/~jyu67/)
 * [Mengyuan Zhang](https://math.berkeley.edu/~myzhang/)
+* [Lauren Heller](https://github.com/lcrantonh)
