@@ -12,6 +12,23 @@
 
 3.  Typing Ctrl-L will clear the screen in terminal to clean up the display.
 
+
+### Justin Chen
+
+1. One instance that `apply` should not be used: if you want to prematurely stop evaluation, `return` may not behave as expected inside an `apply` (the `return` statement is caught by the function that is being applied, but not by any function which the `apply` statement lives inside). E.g.
+
+       i1 : hasAMultipleOf5 := L -> ( apply(L, i -> if i % 5 == 0 then return true); false );
+
+       i2 : hasAMultipleOf5 {1,2,3,4,5}
+
+       o2 = false
+
+   The workaround is to use a `for` loop (which also has `break`, `continue`, etc.)
+
+2. In Emacs/Aquamacs, if certain "random" parts of code are colored red, the reason is that the start comment characters are `--` and `{*`, and (due to design choices) the syntax highlighter also interprets `{-` and `-*` as starting a comment (although functionally they do not!). A solution is to use spaces, e.g. `{-1, 0}` could become `{ -1, 0}`.
+
+3. One can use the global variable `debugLevel` (which has default value `0`) inside a function to give more information in case of an error. However, entering debug mode due to an error (which changes the input prompt from `i*` to `ii*`) does not automatically increase `debugLevel`.
+
 ### Alexandra Seceleanu
 
 Workflow for git (as explained by Branden)
